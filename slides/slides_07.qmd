@@ -800,9 +800,12 @@ David Malet
 
 <!-- https://www.youtube.com/watch?v=ripWaGOboq8 -->
 
-<video src="slide_files/07/ff_malet.mp4" width="99%" 
-controls controlslist="nodownload"></video>
+<!-- <video src="slide_files/07/ff_malet.mp4" width="80%"  -->
+<!-- controls controlslist="nodownload"></video> -->
 
+{{< video https://www.youtube.com/watch?v=ripWaGOboq8 
+    width="90%" 
+    height="80%" >}}
 
 ## Poll results - returning foreign fighters
 
