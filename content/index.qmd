@@ -253,7 +253,7 @@ xaringanExtra::embed_xaringan(
 
 :::
 
-<!-- <video src="pv_class9_lecture.mp4" width="80%"  -->
+<!-- <video src="pv_class9_lecture.mp4" width="81%"  -->
 <!-- controls controlslist="nodownload"></video> -->
 
 # Class 10 
