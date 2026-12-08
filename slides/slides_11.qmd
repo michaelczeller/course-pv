@@ -31,31 +31,30 @@ bibliography: ../../../library.bib
 
 - **short synopsis** for final essay due **Friday (17 January)** (send to me via email)
 
-<!-- ## Presentation groups -->
+## Presentation groups
 
-<!-- ::: panel-tabset -->
-<!-- ## December -->
+::: panel-tabset
+## December
 
-<!-- | Date    | Presenters                       | Method | -->
-<!-- | -------:|:---------------------------------|:------:| -->
-<!-- | 4 Dec:  | Shahadaan, Kristine, Daichi      | ethnography |  -->
-<!-- | 11 Dec: | Bérénice, Zorka, Victoria, Katharina | content analysis | -->
-<!-- | 18 Dec: | Shoam, Aidan, Tara, Sebastian    | QCA |  -->
+| Date    | Presenters                       | Method |
+| -------:|:---------------------------------|:------:|
+| 7 Dec:  |                                  | TBD    | 
+| 14 Dec: | O.P., J.M., and H.W.             | TBD    | 
+| 21 Dec: | C.G. and E.J.                    | TBD    | 
 
-<!-- : Presentations line-up -->
+: Presentations line-up
 
-<!-- ## January -->
+## January
 
-<!-- | Date    | Presenters                       | Method | -->
-<!-- | -------:|:---------------------------------|:------:| -->
-<!-- | 8 Jan:  |                                  | TBD    |  -->
-<!-- | 15 Jan: |                                  | TBD    |  -->
-<!-- | 22 Jan: |                                  | TBD    |  -->
-<!-- | 29 Jan: |                                  | TBD    |  -->
+| Date    | Presenters                       | Method |
+| -------:|:---------------------------------|:------:|
+| 11 Jan: | J.B.                             | TBD    | 
+| 18 Jan: |                                  | TBD    | 
+| 25 Jan: |                                  | TBD    | 
 
-<!-- : Presentations line-up -->
+: Presentations line-up
 
-<!-- ::: -->
+:::
 
 <!-- []{style="font-size:10px;"} -->
 
@@ -2063,6 +2062,16 @@ This argument, it should be clarified, is [probabilistic, not lawlike]{style="co
 
 <!-- @darby1986intimidation -->
 <!-- John Darby, for example, has studied three local communities in Greater Belfast?Kileen/Banduff, the Upper Ash bourne Estates, and Dunville.56 All three communities have mixed populations, but the first two have seen a lot of violence since the late 1960s, whereas the third has been quiet. Darby found that churches, schools, and political parties were segregated in all three communities, but Dunville had some distinctive features not shared by the other two. In contrast to the segregated voluntary groups in the first two commu nities, Dunville had mixed rotary and lions clubs, soccer clubs, and bowling clubs, as well as clubs for cricket, athletics, boxing, field hockey, swimming, table tennis, and golf. There was also a vigorous and mixed single parents club. These results are quite consistent with my Indian findings. -->
+
+## next meeting
+
+- repressive state responses 
+- in the meantime... 
+
+
+::: {style="text-align: center;"}
+**[_Io Saturnalia!_ and happy holidays]{style="color:forestgreen; font-size:120px;"}** 
+:::
 
 # Any feedback for this class? {background-color="#2c844c"}
 
