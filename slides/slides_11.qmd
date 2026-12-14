@@ -29,7 +29,7 @@ bibliography: ../../../library.bib
 <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
 ```
 
-- **short synopsis** for final essay due **Friday (17 January)** (send to me via email)
+<!-- - **short synopsis** for final essay due **Friday (17 January)** (send to me via email) -->
 
 ## Presentation groups
 
@@ -40,7 +40,7 @@ bibliography: ../../../library.bib
 | -------:|:---------------------------------|:------:|
 | 7 Dec:  |                                  | TBD    | 
 | 14 Dec: | O.P., J.M., and H.W.             | TBD    | 
-| 21 Dec: | C.G. and E.J.                    | TBD    | 
+| 21 Dec: |                                  |        | 
 
 : Presentations line-up
 
@@ -49,8 +49,8 @@ bibliography: ../../../library.bib
 | Date    | Presenters                       | Method |
 | -------:|:---------------------------------|:------:|
 | 11 Jan: | J.B.                             | TBD    | 
-| 18 Jan: |                                  | TBD    | 
-| 25 Jan: |                                  | TBD    | 
+| 18 Jan: | E.J.                             | TBD    | 
+| 25 Jan: | C.G.                             | TBD    | 
 
 : Presentations line-up
 
