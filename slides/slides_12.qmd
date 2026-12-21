@@ -29,7 +29,7 @@ bibliography: ../../../library.bib
 <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
 ```
 
-- **short synopsis** for final essay due **Friday (17 January)** (send to me via email)
+- **short synopsis** for final essay due **Friday (15 January)** (send to me via email)
 
 <!-- ## Presentation groups -->
 
@@ -71,7 +71,7 @@ Please take a few minutes to fill in the course feedback survey (check your LMU 
 
 If have an opinion on these points in the comments:
 
-- Would you have preferred getting a specific [assigned organisation]{style="color:violet;"} to independently study in depth? [Yes]{style="color:blue;"}/[No]{style="color:red;"}
+- Any comments about how the [assigned organisations]{style="color:violet;"} are used to generate discussion?
 - Would you have liked more [structured discussions]{style="color:violet;"} (e.g., set debates on class topics)? [Yes]{style="color:blue;"}/[No]{style="color:red;"}
 - Would you rather that class readings are drawn from [textbook(s)]{style="color:violet;"} than journal articles? [Yes]{style="color:blue;"}/[No]{style="color:red;"}
 - changes or additions to the course website?
@@ -1111,7 +1111,7 @@ mapview(de_reos_national_banned_sf, col.regions = "red",
         label = "SHORT_NAME",
         legend = T, 
         layer.name = 'banned groups', 
-        map.types = c("CartoDB.DarkMatter", "CartoDB.Positron"),
+        map.types = c("OpenStreetMap"),
         popup = popupTable(de_reos_national_banned_sf,
                            zcol=c("SHORT_NAME","SCOPE","REGION","LOCATION",
                                   "FIRST_IN_VfS_REPORT","LAST_IN_VfS_REPORT","BAN_DATE")))+
@@ -1119,7 +1119,7 @@ mapview(de_reos_national_banned_sf, col.regions = "red",
         label = "SHORT_NAME",
         legend = T, 
         layer.name = 'monitored groups', 
-        map.types = c("CartoDB.DarkMatter", "CartoDB.Positron"),
+        map.types = c("OpenStreetMap"),
         popup = popupTable(de_reos_national_Nbanned_sf,
                            zcol=c("SHORT_NAME","SCOPE","REGION","LOCATION",
                                   "FIRST_IN_VfS_REPORT","LAST_IN_VfS_REPORT")))
